@@ -40,3 +40,24 @@ The assignment is an introductory Java Object-Oriented Programming (OOP) exercis
    javac src/book.java src/Main.java
    java -cp src Main
    ```
+
+---
+
+## 📸 Sample Output
+
+```
+=== CAT201 Assignment 1: Java OOP Demo ===
+Book Details:
+  Title:  Clean Code
+  Author: Robert C. Martin
+  ISBN:   978-0132350884
+  Price:  $42.99
+
+Updating price of the book using setter...
+Book Details:
+  Title:  Clean Code
+  Author: Robert C. Martin
+  ISBN:   978-0132350884
+  Price:  $39.99
+===========================================
+```
